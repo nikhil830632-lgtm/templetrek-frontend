@@ -12,10 +12,10 @@ bottom_part = '// Fallback for missing temples' + bottom_part_split[1]
 
 # In the bottom part, there's `defaultTempleData` up to line ~666, and then `// Initialize Explore Page Links`
 # Let's wrap the initialization part.
-init_start = bottom_part.find('// Initialize Explore Page Links')
+init_split = bottom_part.split('// Initialize Explore Page Links', 1)
 
-fallback_code = bottom_part[:init_start]
-init_code = bottom_part[init_start:]
+fallback_code = init_split[0]
+init_code = '// Initialize Explore Page Links' + init_split[1] if len(init_split) > 1 else ""
 
 new_js = top_part + """
 let templeData = {};
