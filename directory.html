@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food & Stay Directory - TempleTrek</title>
+
+    <meta property="og:title" content="TempleTrek - Plan Your Pilgrimage">
+    <meta property="og:description" content="Budget-friendly temple travel planner in India">
+    <meta property="og:image" content="assets/hero-bg.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-om logo-icon"></i>
+                TempleTrek
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="temples.html">Destinations</a>
+                <a href="planner.html">Plan Trip</a>
+                <a href="directory.html" class="active">Food & Stays</a>
+                <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Login / Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <section class="section-padding directory-section" style="padding-top: 8rem; min-height: 100vh;">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h1 class="section-title">Food & Stay Directory</h1>
+                <p class="section-subtitle">A curated list of Dharamshalas, budget hotels, and local food stalls around
+                    all major temples.</p>
+            </div>
+
+            <!-- Filters -->
+            <div
+                style="background: var(--surface); padding: 1rem; border-radius: var(--border-radius-md); box-shadow: var(--shadow-sm); display: flex; gap: 1rem; margin-bottom: 2rem; align-items: center; justify-content: center; flex-wrap: wrap;">
+                <strong><i class="fa-solid fa-filter"></i> Search By:</strong>
+                <select id="locationFilter" style="width: auto; padding: 0.5rem; flex: 1; max-width: 200px;">
+                    <option value="all">All Destinations</option>
+                    <option value="tirupati">Tirupati</option>
+                    <option value="srisailam">Srisailam</option>
+                    <option value="madurai">Madurai</option>
+                    <option value="kashi">Kashi (Varanasi)</option>
+                    <option value="ramanathaswamy">Rameshwaram</option>
+                    <option value="puri">Puri</option>
+                    <option value="vaishno">Vaishno Devi</option>
+                    <option value="dwarkadhish">Dwarka</option>
+                    <option value="brihadeeswara">Thanjavur</option>
+                    <option value="badrinath">Badrinath</option>
+                    <option value="kanchipuram">Kanchipuram</option>
+                </select>
+                <select id="categoryFilter" style="width: auto; padding: 0.5rem; flex: 1; max-width: 200px;">
+                    <option value="all">All Categories</option>
+                    <option value="dharamshala">Dharamshalas</option>
+                    <option value="budget">Budget Hotels</option>
+                    <option value="premium">Premium Hotels</option>
+                    <option value="restaurant">Local Restaurants</option>
+                    <option value="street">Street Food</option>
+                </select>
+                <button id="filterBtn" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Filter Results</button>
+            </div>
+
+            <div class="destinations-grid directory-grid">
+
+                <!-- Directory Card 1: Stay -->
+                <div class="destination-card directory-card" data-location="srisailam" data-category="budget">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-bed"></i>
+                        Budget Stay</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1596395819057-cbdc11cbbaf6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Haritha Hotel Srisailam" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Haritha Hotel (APTDC)</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Near Mallikarjuna Swamy Temple, Srisailam</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Government-run guest
+                            house. Clean rooms, AC/Non-AC available. Very close to the northern gate of the temple.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star-half-stroke"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.1 (124
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹ ₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹900 - ₹2,500/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Directory Card 2: Food -->
+                <div class="destination-card directory-card" id="food" data-location="tirupati"
+                    data-category="restaurant">
+                    <div class="destination-badge" style="background: #10B981;"><i class="fa-solid fa-bowl-rice"></i>
+                        South Indian Veg</div>
+                    <div class="destination-img">
+                        <img src="assets/food.jpg" alt="Local Dosa Tiffin Center" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Sri Venkateswara Tiffin Center</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> RTC Bus Stand Road, Tirupati</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Famous for their
+                            Ghee Roast Dosa and fresh Idlis wrapped in completely biodegradable banana plates.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.8 (890
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">Avg. ₹50/person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Directory Card 3: Stay -->
+                <div class="destination-card directory-card" data-location="tirupati" data-category="dharamshala">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-kaaba"></i>
+                        Dharamshala</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1549294413-26f195200c16?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="TTD Srinivasam Complex" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>TTD Srinivasam / Madhavam</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Opposite APSRTC, Tirupati</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Premium TTD
+                            accommodations offering massive AC rooms at heavily subsidized prices. Book 1 month strictly
+                            in advance.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.4 (5,210
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹200 - ₹500/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Directory Card 4: Food -->
+                <div class="destination-card directory-card" data-location="madurai" data-category="restaurant">
+                    <div class="destination-badge" style="background: #10B981;"><i class="fa-solid fa-leaf"></i> Pure
+                        Veg Thali</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1621252171092-d352dceb5454?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Saravana Bhavan Madurai" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Hotel Saravana Bhavan</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Near Meenakshi Temple, Madurai</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Iconic South Indian
+                            chain known for highly consistent and hygienic filter coffee and multi-course unlimited
+                            thalis.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.6 (12,190
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹ ₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">Avg. ₹250/person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ADDED MORE CARDS -->
+                <!-- Kashi Stay -->
+                <div class="destination-card directory-card" data-location="kashi" data-category="premium">
+                    <div class="destination-badge" style="background: #8B5CF6;"><i class="fa-solid fa-crown"></i>
+                        Premium Stay</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Taj Nadesar" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Taj Nadesar Palace</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Varanasi, Uttar Pradesh</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">A historic palace
+                            turned luxury heritage hotel set amidst mango orchards and jasmine fields.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.9 (2,100
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹ ₹ ₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹15,000+/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kashi Food -->
+                <div class="destination-card directory-card" data-location="kashi" data-category="street">
+                    <div class="destination-badge" style="background: #EAB308;"><i class="fa-solid fa-fire-burner"></i>
+                        Street Food</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Kashi Chat" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Kashi Chat Bhandar</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Godowlia, Varanasi</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Famous for Tamatar
+                            Chaat, Palak Patta Chaat and thick creamy Lassis.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star-half-stroke"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.5 (8,900
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹80/person</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rameshwaram Stay -->
+                <div class="destination-card directory-card" data-location="ramanathaswamy" data-category="budget">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-bed"></i>
+                        Budget Stay</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1596395819057-cbdc11cbbaf6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="TTDC Yatri Nivas" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>TTDC Yatri Nivas</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Rameshwaram, Tamil Nadu</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Safe, government-run
+                            lodging with massive parking and basic, clean rooms for pilgrims.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">3.8 (1,400
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹800 - ₹1,800/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Puri Food -->
+                <div class="destination-card directory-card" data-location="puri" data-category="street">
+                    <div class="destination-badge" style="background: #10B981;"><i class="fa-solid fa-bowl-rice"></i>
+                        Prasadam</div>
+                    <div class="destination-img">
+                        <img src="assets/food.jpg" alt="Ananda Bazaar" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Ananda Bazaar (Mahaprasad)</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Inside Jagannath Temple, Puri</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">The world's largest
+                            kitchen serving 56 varieties (Chappan Bhog) cooked only in earthen pots over firewood.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">5.0
+                                (Divine)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹100 - ₹200/meal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vaishno Devi Stay -->
+                <div class="destination-card directory-card" data-location="vaishno" data-category="dharamshala">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-kaaba"></i>
+                        Dharamshala</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1549294413-26f195200c16?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Shrine Board" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Shrine Board Accommodation</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Katra, Jammu & Kashmir</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Official
+                            accommodation (Niharika, Adhkuwari, Bhawan) offering dormitories and private AC/Non-AC
+                            rooms.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.2 (3,400
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹150 - ₹1,200/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dwarka Stay -->
+                <div class="destination-card directory-card" data-location="dwarkadhish" data-category="budget">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-bed"></i>
+                        Budget Stay</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1596395819057-cbdc11cbbaf6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Hotel Gomti" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Hotel Gomti</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Dwarka, Gujarat</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Very close to the
+                            main Dwarkadhish temple and Gomti Ghat. Clean and functional for budget travelers.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">3.7 (800
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹1,200 - ₹2,000/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thanjavur Stay -->
+                <div class="destination-card directory-card" data-location="brihadeeswara" data-category="budget">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-bed"></i>
+                        Budget Stay</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1596395819057-cbdc11cbbaf6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Tanjore Hi Hotel" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Tanjore Hi Hotel</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Thanjavur, Tamil Nadu</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">A boutique budget
+                            stay located opposite the Thanjavur Maratha Palace with high-quality artistic interiors.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.1 (650
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹ ₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹2,500 - ₹3,500/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badrinath Dharamshala -->
+                <div class="destination-card directory-card" data-location="badrinath" data-category="dharamshala">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-kaaba"></i>
+                        Dharamshala</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1549294413-26f195200c16?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Bhajan Ashram" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Bhajan Ashram</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Badrinath, Uttarakhand</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Provides basic
+                            dormitories and rooms just 200m walking distance from the main temple. Hot water timings
+                            apply.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">3.5 (950
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹300 - ₹800/night</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kanchipuram Stay -->
+                <div class="destination-card directory-card" data-location="kanchipuram" data-category="budget">
+                    <div class="destination-badge" style="background: var(--primary);"><i class="fa-solid fa-bed"></i>
+                        Budget Stay</div>
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1596395819057-cbdc11cbbaf6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="SBK Park Inn" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>SBK Park Inn</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Kanchipuram, Tamil Nadu</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Centrally located
+                            offering clean rooms with AC. Very close to the main Kamakshi Amman temple.</p>
+                        <div class="directory-rating" style="color: var(--accent); margin: 0.5rem 0;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                            <span style="color: var(--text-dark); margin-left: 0.5rem; font-size: 0.85rem;">4.2 (1,150
+                                reviews)</span>
+                        </div>
+                        <div class="destination-footer" style="padding-top: 0.5rem;">
+                            <span class="price-tag">₹</span>
+                            <span style="font-size: 0.9rem; font-weight: 500;">₹1,500 - ₹2,500/night</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtn = document.getElementById('filterBtn');
+            const locationFilter = document.getElementById('locationFilter');
+            const categoryFilter = document.getElementById('categoryFilter');
+            const cards = document.querySelectorAll('.directory-card');
+
+            function applyFilters() {
+                const selectedLocation = locationFilter.value;
+                const selectedCategory = categoryFilter.value;
+
+                cards.forEach(card => {
+                    const cardLocation = card.getAttribute('data-location');
+                    const cardCategory = card.getAttribute('data-category');
+
+                    const locationMatch = selectedLocation === 'all' || cardLocation === selectedLocation;
+                    const categoryMatch = selectedCategory === 'all' || cardCategory === selectedCategory;
+
+                    if (locationMatch && categoryMatch) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            }
+
+            filterBtn.addEventListener('click', applyFilters);
+            locationFilter.addEventListener('change', applyFilters);
+            categoryFilter.addEventListener('change', applyFilters);
+        });
+    </script>
+</body>
+
+</html>

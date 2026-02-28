@@ -1,0 +1,1182 @@
+{
+  "tirupati": {
+    "name": "Tirumala Tirupati",
+    "location": "Andhra Pradesh, India",
+    "portal": {
+      "name": "TTD Portal",
+      "link": "https://ttdevasthanams.ap.gov.in"
+    },
+    "tips": [
+      "Men MUST wear Dhoti with shirt/kurta. Women MUST wear Saree or Chudidar.",
+      "Special Entry Darshan (₹300) must be booked 2-3 months in advance.",
+      "No Electronics: Mobiles, laptops, and cameras are absolutely banned."
+    ],
+    "food": {
+      "budget": [
+        "Idli Factory",
+        "Dojin Smart Restaurant",
+        "Hotel Bhimas",
+        "Lakshmi Narayana Bhavan (good veg options)",
+        "MatrRusri Tarigonda Vengamamba Annaprasadam (Free)"
+      ],
+      "mid": [
+        "Mayura Restaurant",
+        "Minerva Coffee Shop",
+        "Zodiac Multicuisine"
+      ],
+      "fine": [
+        "Vyom (Ekanté Bliss)",
+        "Saarangi (Tirumala)"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "Temple Stays",
+        "Pilgrim Guesthouses (walkable to local food)"
+      ],
+      "mid": [
+        "Comfort hotels near Tirupati base"
+      ],
+      "premium": [
+        "Full-service hotels near city center with restaurant & amenities"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "TPTY / RU",
+          "dest": "TPTY",
+          "name": "Padmavathi Express / Narayanadri",
+          "time": "~10-17h • Overnight",
+          "price": "₹360 - ₹2,000+"
+        },
+        "bus": {
+          "badge": "MGBS / Ameerpet",
+          "dest": "RTC Bus Stand",
+          "name": "TSRTC & Pvt Volvos",
+          "time": "~9h - 14h • Multiple daily",
+          "price": "₹700 - ₹2,000+"
+        },
+        "flight": {
+          "badge": "TIR (14km)",
+          "dest": "TIR",
+          "name": "Direct Economy Flights",
+          "time": "~1h 10m",
+          "price": "₹2,800 - ₹6,000+"
+        },
+        "road": {
+          "badge": "~560-594 km Drive",
+          "name": "Via NH44/NH16 Route",
+          "time": "~10-11 hours by car",
+          "stops": [
+            "Hyderabad",
+            "Jadcherla",
+            "Kurnool",
+            "Battuluru",
+            "Chagalamarri",
+            "Kadapa",
+            "Koduru",
+            "Tirupati"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Standard Tiruvanchur Darshan",
+            "price": "₹4,300/pp",
+            "desc": "Includes Volvo AC bus, breakfast, and fast-track darshan ticket."
+          },
+          {
+            "title": "Premium Flight Package",
+            "price": "₹12,000/pp",
+            "desc": "Flights + 4-Star Stay + VIP Darshan + Local taxi."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "TDU -> HYD -> TPTY",
+          "dest": "TPTY",
+          "name": "Connecting / Rayalaseema Exp",
+          "time": "~14h 30m",
+          "price": "₹700 - ₹2,500+"
+        },
+        "bus": {
+          "badge": "TDU Bus Stand",
+          "dest": "RTC Bus Stand",
+          "name": "TSRTC (Change at HYD)",
+          "time": "~14h",
+          "price": "₹1,000 - ₹2,500"
+        },
+        "flight": {
+          "badge": "via HYD (85km)",
+          "dest": "TIR",
+          "name": "Drive to HYD + Flight",
+          "time": "~3h car + 1h 10m Flight",
+          "price": "₹3,500+"
+        },
+        "road": {
+          "badge": "~645 km Drive",
+          "name": "Via Outer Ring Road -> NH44",
+          "time": "~12-13 hours by car",
+          "stops": [
+            "Tandur",
+            "Chevella",
+            "Hyderabad ORR",
+            "Jadcherla",
+            "Kurnool",
+            "Kadapa",
+            "Tirupati"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Tandur Pick-up Tour",
+            "price": "₹5,500/pp",
+            "desc": "AC Sleeper Bus from Tandur to Tirupati + Darshan."
+          }
+        ]
+      }
+    }
+  },
+  "kashi": {
+    "name": "Kashi Vishwanath",
+    "location": "Varanasi, Uttar Pradesh",
+    "portal": {
+      "name": "Kashi Vishwanath Portal",
+      "link": "https://shrikashivishwanath.org"
+    },
+    "tips": [
+      "Ganga Aarti at Dashashwamedh Ghat happens daily at 6:45 PM. Reach by 5 PM.",
+      "Beware of touts offering special darshan. Use official Kashi Vishwanath App.",
+      "Dress modestly. Leather items may not be allowed in the inner sanctum."
+    ],
+    "food": {
+      "budget": [
+        "Kashi Chat Bhandar",
+        "Deena Chaat Bhandar",
+        "Blue Lassi Shop",
+        "Street-side Kachori Sabzi"
+      ],
+      "mid": [
+        "Baati Chokha Restaurant",
+        "Canton Royale Restaurant",
+        "Aum Cafe"
+      ],
+      "fine": [
+        "The Palate (Ramada Plaza)",
+        "Tadka (Hotel Madin)"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "Hotel The Legacy",
+        "Mangal Kashi P Guest House",
+        "Hotel Siddharth",
+        "Kashi Darshnam",
+        "Central Residency",
+        "Ganges-facing guest houses"
+      ],
+      "mid": [
+        "3★ hotels with breakfast & local food near ghats"
+      ],
+      "premium": [
+        "Taj Nadesar Palace",
+        "WelcomHeritage Jukaso Ganges",
+        "Ramada Plaza JHV",
+        "IHCL stays with luxury dining"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "BSB / DDU",
+          "dest": "BSB",
+          "name": "Secunderabad - Varanasi Exp",
+          "time": "~24-30h+ • Long Journey",
+          "price": "₹950 - ₹6,000"
+        },
+        "bus": {
+          "badge": "MGBS",
+          "dest": "Varanasi Bus Stand",
+          "name": "Multi-leg NH Route",
+          "time": "~2Days continuous drive",
+          "price": "Fuel/Bus varies"
+        },
+        "flight": {
+          "badge": "VNS (25km)",
+          "dest": "VNS",
+          "name": "HYD -> VNS Flights",
+          "time": "~4h (Direct/1-stop)",
+          "price": "₹7,600 - ₹14,000"
+        },
+        "road": {
+          "badge": "~1,280 km Drive",
+          "name": "Via NH44 & NH30",
+          "time": "~15-18 hours continuous drive",
+          "stops": [
+            "Hyderabad",
+            "Adilabad",
+            "Nagpur",
+            "Jabalpur",
+            "Rewa",
+            "Mirzapur",
+            "Varanasi"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Kashi Yatra Special",
+            "price": "₹18,500/pp",
+            "desc": "Flights + 3 Nights Hotel + Boat Ride + Guided Aarti Tour."
+          },
+          {
+            "title": "Budget Sleeper Tour",
+            "price": "₹8,999/pp",
+            "desc": "Sleeper Class Train + Budget Ashram Stay + Darshan Assist."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "BSB / DDU",
+          "dest": "BSB",
+          "name": "Connect via Secunderabad",
+          "time": "~31h total",
+          "price": "₹1,050 - ₹6,500"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "Varanasi",
+          "name": "Bus to HYD -> Varanasi",
+          "time": "~48h total",
+          "price": "Varies"
+        },
+        "flight": {
+          "badge": "via HYD",
+          "dest": "VNS",
+          "name": "Drive to HYD -> VNS Flight",
+          "time": "~6h total duration",
+          "price": "₹8,500+"
+        },
+        "road": {
+          "badge": "~1,350 km Drive",
+          "name": "Tandur to NH44 Route",
+          "time": "~18-20 hours drive",
+          "stops": [
+            "Tandur",
+            "Hyderabad ORR",
+            "Nagpur",
+            "Jabalpur",
+            "Varanasi"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Holy Ganga Tour",
+            "price": "₹19,999/pp",
+            "desc": "Taxi from Tandur to HYD Airport -> Flights -> Full Kashi Tour."
+          }
+        ]
+      }
+    }
+  },
+  "ramanathaswamy": {
+    "name": "Ramanathaswamy",
+    "location": "Rameshwaram, Tamil Nadu",
+    "portal": {
+      "name": "Rameswaram Temple Portal",
+      "link": "https://hrce.tn.gov.in"
+    },
+    "tips": [
+      "It is customary to bathe in the 22 holy wells (Theerthams) before darshan.",
+      "Best time to visit is early morning, expect long queues for well-bathing.",
+      "Temple timings: 5 AM - 1 PM, 3 PM - 9 PM."
+    ],
+    "food": {
+      "budget": [
+        "Local eateries with authentic South Indian meals"
+      ],
+      "mid": [
+        "Sri Saravana Bhavan",
+        "Hotel TamilNadu Restaurant"
+      ],
+      "fine": [
+        "Rameswaram Grand Dining"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "TTDC Yatri Nivas",
+        "Local lodges"
+      ],
+      "mid": [
+        "Hotel TamilNadu",
+        "Hotel Rameswaram Grand"
+      ],
+      "premium": [
+        "Jiwan Residency",
+        "Daiwik Hotels"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "RMM",
+          "dest": "RMM",
+          "name": "HYB -> Rameswaram",
+          "time": "~26h+",
+          "price": "₹850 - ₹3,500"
+        },
+        "bus": {
+          "badge": "MGBS",
+          "dest": "RMM Bus Stand",
+          "name": "Via Bangalore / Madurai transfers",
+          "time": "~24h+",
+          "price": "₹2,000 - ₹4,500"
+        },
+        "flight": {
+          "badge": "IXM (Madurai)",
+          "dest": "IXM",
+          "name": "Flight to Madurai + Taxi",
+          "time": "~6h (Flight + Taxi)",
+          "price": "₹6,500+"
+        },
+        "road": {
+          "badge": "~1,150 km Drive",
+          "name": "Via NH44",
+          "time": "~18 hours continuous drive",
+          "stops": [
+            "Hyderabad",
+            "Kurnool",
+            "Bengaluru bypass",
+            "Salem",
+            "Madurai",
+            "Rameshwaram"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Rameswaram Discovery",
+            "price": "₹14,500/pp",
+            "desc": "Train Travel + 2 Nights Stay + Pamban Bridge Tour + Darshan."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "RMM",
+          "dest": "RMM",
+          "name": "Via Secunderabad",
+          "time": "~28h+",
+          "price": "₹950 - ₹4,000"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "RMM",
+          "name": "Via Hyd/Bangalore",
+          "time": "~28h",
+          "price": "Varies"
+        },
+        "flight": {
+          "badge": "IXM",
+          "dest": "IXM",
+          "name": "Drive to HYD -> IXM Flight",
+          "time": "~8h total",
+          "price": "₹7,500+"
+        },
+        "road": {
+          "badge": "~1,220 km Drive",
+          "name": "Via ORR to NH44",
+          "time": "~20 hours drive",
+          "stops": [
+            "Tandur",
+            "Hyderabad ORR",
+            "Bengaluru",
+            "Madurai",
+            "Rameshwaram"
+          ]
+        },
+        "packages": [
+          {
+            "title": "South Yatra",
+            "price": "₹16,000/pp",
+            "desc": "Includes pickup from Tandur to Hyderabad airport."
+          }
+        ]
+      }
+    }
+  },
+  "puri": {
+    "name": "Puri Jagannath",
+    "location": "Puri, Odisha",
+    "portal": {
+      "name": "Shree Jagannatha Portal",
+      "link": "https://shreejagannatha.in/"
+    },
+    "tips": [
+      "Non-Hindus are not allowed inside the main temple.",
+      "Must try the Mahaprasad (Abhada) served daily in the Ananda Bazaar.",
+      "Mobile phones and cameras are prohibited inside."
+    ],
+    "food": {
+      "budget": [
+        "Ananda Bazaar (Mahaprasad)",
+        "Chung Wah Restaurant",
+        "Local Beach Shacks"
+      ],
+      "mid": [
+        "Wildgrass Restaurant",
+        "Dalma (Odia Cuisine)",
+        "Bhojohori Manna"
+      ],
+      "fine": [
+        "Ocean Cafe (Hans Coco Palm)",
+        "Mayfair Waves Restaurants"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "Hare Krushna lodge",
+        "Local inns"
+      ],
+      "mid": [
+        "Treebo Sidhartha Inn",
+        "Chanakya BNR Hotel"
+      ],
+      "premium": [
+        "Pride Ananya Resorts"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "PURI / BBS",
+          "dest": "PURI",
+          "name": "Visakha Expr / East Coast Expr",
+          "time": "~20h+",
+          "price": "₹750 - ₹3,500"
+        },
+        "bus": {
+          "badge": "MGBS",
+          "dest": "Puri Bus Stand",
+          "name": "Multi-leg (Via Vizag/Bhubaneswar)",
+          "time": "~26h+",
+          "price": "₹2,500+"
+        },
+        "flight": {
+          "badge": "BBI (Bhubaneswar)",
+          "dest": "BBI",
+          "name": "HYD -> BBI Flights (60km to Puri)",
+          "time": "~1h 30m Flight + 1.5h Drive",
+          "price": "₹5,000+"
+        },
+        "road": {
+          "badge": "~1,050 km Drive",
+          "name": "Via NH65 & NH16",
+          "time": "~18 hours continuous drive",
+          "stops": [
+            "Hyderabad",
+            "Vijayawada",
+            "Rajahmundry",
+            "Visakhapatnam",
+            "Berhampur",
+            "Puri"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Puri Golden Triangle",
+            "price": "₹15,000/pp",
+            "desc": "Flights + 3 Nights Hotel + Puri/Konark/Bhubaneswar Tour."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "PURI",
+          "dest": "PURI",
+          "name": "Connect via Secunderabad",
+          "time": "~26h total",
+          "price": "₹950 - ₹4,000"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "Puri",
+          "name": "Bus to HYD -> BBS -> Puri",
+          "time": "~30h total",
+          "price": "Varies"
+        },
+        "flight": {
+          "badge": "via HYD",
+          "dest": "BBI",
+          "name": "Drive to HYD -> BBI Flight",
+          "time": "~5h total duration",
+          "price": "₹6,500+"
+        },
+        "road": {
+          "badge": "~1,160 km Drive",
+          "name": "Tandur to NH65 Route",
+          "time": "~21 hours drive",
+          "stops": [
+            "Tandur",
+            "Hyderabad ORR",
+            "Vijayawada",
+            "Visakhapatnam",
+            "Puri"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Odisha Coastal Tour",
+            "price": "₹17,000/pp",
+            "desc": "Includes pickup from Tandur to Hyderabad airport."
+          }
+        ]
+      }
+    }
+  },
+  "vaishno": {
+    "name": "Vaishno Devi",
+    "location": "Katra, Jammu & Kashmir",
+    "portal": {
+      "name": "Shri Mata Vaishno Devi Shrine",
+      "link": "https://www.maavaishnodevi.org/"
+    },
+    "tips": [
+      "Yatra Parchi (slip) is mandatory before starting the trek.",
+      "Trek is 13km from Katra. Ponies, palanquins, and helicopters are available.",
+      "Heavy woolens needed in winter. Comfortable walking shoes are a must."
+    ],
+    "food": {
+      "budget": [
+        "Prem Vaishno Dhaba",
+        "Sagar Ratna (Katra)",
+        "Shrine Board Langar"
+      ],
+      "mid": [
+        "Madhuban (Sattvic)",
+        "Manoranjan Dhaba"
+      ],
+      "fine": [
+        "The WelcomCafe (Vivanta Katra)"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "Shrine Board Accommodation (Niharika, etc.)",
+        "Guesthouses in Katra"
+      ],
+      "mid": [
+        "Hotel Subash International",
+        "K C Residency Katra"
+      ],
+      "premium": [
+        "Vivanta Katra",
+        "Welcomhotel by ITC Katra"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "SVDK (Katra)",
+          "dest": "SVDK",
+          "name": "Connecting / Direct Trains",
+          "time": "~36h+",
+          "price": "₹1,100 - ₹5,000"
+        },
+        "bus": {
+          "badge": "Multiple",
+          "dest": "Katra",
+          "name": "Via Delhi (Very Long)",
+          "time": "~48h+",
+          "price": "₹3,500+"
+        },
+        "flight": {
+          "badge": "IXJ (Jammu)",
+          "dest": "IXJ",
+          "name": "HYD -> IXJ Flights (50km to Katra)",
+          "time": "~3h 30m Flight + 1.5h Drive",
+          "price": "₹8,000+"
+        },
+        "road": {
+          "badge": "~2,050 km Drive",
+          "name": "Via NH44",
+          "time": "~32 hours continuous drive",
+          "stops": [
+            "Hyderabad",
+            "Nagpur",
+            "Agra",
+            "Delhi",
+            "Ludhiana",
+            "Jammu",
+            "Katra"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Mata Darshan by Air",
+            "price": "₹22,000/pp",
+            "desc": "Flights + 2 Nights Stay + Helicopter Tickets."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "SVDK",
+          "dest": "SVDK",
+          "name": "Connect via Secunderabad/Delhi",
+          "time": "~40h total",
+          "price": "₹1,200 - ₹5,500"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "Katra",
+          "name": "Multi-day travel",
+          "time": "50h+",
+          "price": "Varies"
+        },
+        "flight": {
+          "badge": "via HYD",
+          "dest": "IXJ",
+          "name": "Drive to HYD -> IXJ Flight",
+          "time": "~7h total duration",
+          "price": "₹9,000+"
+        },
+        "road": {
+          "badge": "~2,150 km Drive",
+          "name": "Tandur to NH44 Route",
+          "time": "~35 hours drive",
+          "stops": [
+            "Tandur",
+            "Hyderabad ORR",
+            "Nagpur",
+            "Delhi",
+            "Katra"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Vaishno Yatra",
+            "price": "₹24,000/pp",
+            "desc": "Includes Tandur to HYD transfer + Helicopter Package."
+          }
+        ]
+      }
+    }
+  },
+  "dwarkadhish": {
+    "name": "Dwarkadhish Temple",
+    "location": "Dwarka, Gujarat",
+    "portal": {
+      "name": "Dwarkadhish Temple Website",
+      "link": "https://dwarkadhish.org/"
+    },
+    "tips": [
+      "Temple timings: 6:30 AM to 1 PM and 5 PM to 9:30 PM.",
+      "Attend the Mangla Aarti or Shringar Aarti for a divine experience.",
+      "Take the ferry to Bet Dwarka (island temple)."
+    ],
+    "food": {
+      "budget": [
+        "Shrinath Dining Hall",
+        "Local Gujarati Thali joints",
+        "Street side Fafda/Jalebi"
+      ],
+      "mid": [
+        "Blue Coriander",
+        "Charmi Restaurant"
+      ],
+      "fine": [
+        "Swati Restaurant (VITS)",
+        "Mercure Dwarka Dining"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "Hotel Gomti"
+      ],
+      "mid": [
+        "VITS Devbhumi"
+      ],
+      "premium": [
+        "Hotel The Grand Ladhukara",
+        "Lemon Tree Premier Dwarka"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "DWK (Dwarka)",
+          "dest": "DWK",
+          "name": "Rameswaram Okha Exp / SC Porbandar Expr",
+          "time": "~28h+",
+          "price": "₹850 - ₹4,000"
+        },
+        "bus": {
+          "badge": "MGBS",
+          "dest": "Dwarka",
+          "name": "Via Mumbai / Ahmedabad",
+          "time": "~30h+",
+          "price": "₹3,000+"
+        },
+        "flight": {
+          "badge": "JGA (Jamnagar)",
+          "dest": "JGA",
+          "name": "HYD -> JGA (130km to Dwarka)",
+          "time": "~3h Flight + 2.5h Drive",
+          "price": "₹7,000+"
+        },
+        "road": {
+          "badge": "~1,400 km Drive",
+          "name": "Via NH65 & NH47",
+          "time": "~24 hours continuous drive",
+          "stops": [
+            "Hyderabad",
+            "Solapur",
+            "Pune",
+            "Mumbai",
+            "Ahmedabad",
+            "Rajkot",
+            "Dwarka"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Saurashtra Darshan",
+            "price": "₹19,000/pp",
+            "desc": "Flights + Dwarka & Somnath Temple Tour."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "DWK",
+          "dest": "DWK",
+          "name": "Via Secunderabad/Pune",
+          "time": "~32h total",
+          "price": "₹1,000 - ₹4,500"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "Dwarka",
+          "name": "Multi-leg journey",
+          "time": "~36h total",
+          "price": "Varies"
+        },
+        "flight": {
+          "badge": "via HYD",
+          "dest": "JGA",
+          "name": "Drive to HYD -> JGA Flight",
+          "time": "~8h total duration",
+          "price": "₹8,500+"
+        },
+        "road": {
+          "badge": "~1,350 km Drive",
+          "name": "Tandur to NH65 Route",
+          "time": "~22 hours drive",
+          "stops": [
+            "Tandur",
+            "Solapur",
+            "Pune",
+            "Ahmedabad",
+            "Dwarka"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Krishna Circuit Tour",
+            "price": "₹21,000/pp",
+            "desc": "Includes Tandur pickup."
+          }
+        ]
+      }
+    }
+  },
+  "brihadeeswara": {
+    "name": "Brihadeeswara Temple",
+    "location": "Thanjavur, Tamil Nadu",
+    "portal": {
+      "name": "TN HRCE Portal",
+      "link": "https://hrce.tn.gov.in"
+    },
+    "tips": [
+      "Best visited early morning or late afternoon to avoid the hot stone floors.",
+      "Hire an official guide to fully appreciate the Chola architecture.",
+      "Temple timings: 6 AM - 12:30 PM, 4 PM - 8:30 PM."
+    ],
+    "food": {
+      "budget": [
+        "Sri Sangeethas",
+        "Vasanth Bhavan",
+        "Local Mess"
+      ],
+      "mid": [
+        "Hotel Gnanam Restaurant",
+        "Thanjavur Maratha Cafe"
+      ],
+      "fine": [
+        "Svatma (Authentic Tamil Cuisine)",
+        "Sangam Hotel Dining"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "Tanjore Hi Hotel",
+        "Hotel Raks",
+        "Budget Lodges near Old Bus Stand"
+      ],
+      "mid": [
+        "Hotel Gnanam",
+        "Sangam Hotel Thanjavur",
+        "Great Trails River View Resort"
+      ],
+      "premium": [
+        "Svatma (Relais & Châteaux)",
+        "Cholaa Dynasty"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "TJ (Thanjavur)",
+          "dest": "TJ",
+          "name": "Connecting via Chennai/Trichy",
+          "time": "~16h+",
+          "price": "₹600 - ₹2,500"
+        },
+        "bus": {
+          "badge": "MGBS",
+          "dest": "Thanjavur",
+          "name": "Via Bangalore/Chennai",
+          "time": "~15h+",
+          "price": "₹1,500+"
+        },
+        "flight": {
+          "badge": "TRZ (Trichy)",
+          "dest": "TRZ",
+          "name": "HYD -> TRZ (60km to Thanjavur)",
+          "time": "~2h Flight + 1h Drive",
+          "price": "₹5,500+"
+        },
+        "road": {
+          "badge": "~900 km Drive",
+          "name": "Via NH44 & NH38",
+          "time": "~14 hours continuous drive",
+          "stops": [
+            "Hyderabad",
+            "Kurnool",
+            "Bengaluru",
+            "Salem",
+            "Trichy",
+            "Thanjavur"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Great Chola Temple Tour",
+            "price": "₹16,000/pp",
+            "desc": "Flights + 2 Nights Heritage Stay."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "TJ",
+          "dest": "TJ",
+          "name": "Via Secunderabad/Chennai",
+          "time": "~20h total",
+          "price": "₹800 - ₹3,000"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "Thanjavur",
+          "name": "Via HYD/BLR",
+          "time": "~18h total",
+          "price": "₹2,000+"
+        },
+        "flight": {
+          "badge": "via HYD",
+          "dest": "TRZ",
+          "name": "Drive to HYD -> TRZ Flight",
+          "time": "~5h total duration",
+          "price": "₹7,000+"
+        },
+        "road": {
+          "badge": "~990 km Drive",
+          "name": "Tandur to NH44 Route",
+          "time": "~16 hours drive",
+          "stops": [
+            "Tandur",
+            "Hyderabad ORR",
+            "Bengaluru",
+            "Trichy",
+            "Thanjavur"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Tanjore Heritage",
+            "price": "₹18,000/pp",
+            "desc": "Includes pickup from Tandur."
+          }
+        ]
+      }
+    }
+  },
+  "badrinath": {
+    "name": "Badrinath Temple",
+    "location": "Badrinath, Uttarakhand",
+    "portal": {
+      "name": "Badri Kedar Temple Committee",
+      "link": "https://badrinath-kedarnath.gov.in/"
+    },
+    "tips": [
+      "Temple is only open for 6 months (May to early Nov) due to heavy snow.",
+      "Requires mandatory registration on Uttarakhand tourism portal.",
+      "Altitude sickness is a risk. Carry personal medicines and heavy woolens."
+    ],
+    "food": {
+      "budget": [
+        "Saket Restaurant",
+        "Local Dhabas near Temple",
+        "Mishra Restaurant"
+      ],
+      "mid": [
+        "GMVN Canteen",
+        "Vyas Cafe"
+      ],
+      "fine": [
+        "Dining at Sarovar Portico"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "GMVN Tourist Bungalows",
+        "Ashrams (Parmarth Lok, Kali Kamli)",
+        "Bhajan Ashram"
+      ],
+      "mid": [
+        "Hotel Narayan Palace",
+        "Panchavati Inn"
+      ],
+      "premium": [
+        "Sarovar Portico Badrinath",
+        "Snow Crest"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "HW / DDN",
+          "dest": "Haridwar/Dehradun",
+          "name": "Connecting / Direct Trains",
+          "time": "~30h+",
+          "price": "₹1,000 - ₹5,000"
+        },
+        "bus": {
+          "badge": "Multiple",
+          "dest": "Badrinath",
+          "name": "Via Delhi/Rishikesh (Very Long)",
+          "time": "3+ Days",
+          "price": "₹4,000+"
+        },
+        "flight": {
+          "badge": "DED (Dehradun)",
+          "dest": "DED",
+          "name": "HYD -> DED Flights (315km to Badri)",
+          "time": "~3h Flight + 10h Mountain Drive",
+          "price": "₹9,000+"
+        },
+        "road": {
+          "badge": "~1,900 km Drive",
+          "name": "Via NH44 & NH7",
+          "time": "~32 hours continuous drive (Mountain terrain)",
+          "stops": [
+            "Hyderabad",
+            "Nagpur",
+            "Agra",
+            "Delhi",
+            "Haridwar",
+            "Rishikesh",
+            "Joshimath",
+            "Badrinath"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Do Dham Yatra",
+            "price": "₹35,000/pp",
+            "desc": "Flights + Dehradun/Rishikesh/Badrinath Transport + Stay."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "HW",
+          "dest": "Haridwar",
+          "name": "Connect via Secunderabad/Delhi",
+          "time": "~36h total",
+          "price": "₹1,200 - ₹5,500"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "Badrinath",
+          "name": "Multi-day travel",
+          "time": "4+ Days",
+          "price": "Varies"
+        },
+        "flight": {
+          "badge": "via HYD",
+          "dest": "DED",
+          "name": "Drive to HYD -> DED Flight",
+          "time": "~7h total duration",
+          "price": "₹10,000+"
+        },
+        "road": {
+          "badge": "~1,990 km Drive",
+          "name": "Tandur to NH44 Route",
+          "time": "~36 hours drive",
+          "stops": [
+            "Tandur",
+            "Hyderabad ORR",
+            "Delhi",
+            "Rishikesh",
+            "Joshimath",
+            "Badrinath"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Badrinath Explorer",
+            "price": "₹38,000/pp",
+            "desc": "Includes Tandur to HYD transfer + Complete Yatra Package."
+          }
+        ]
+      }
+    }
+  },
+  "kanchipuram": {
+    "name": "Kanchipuram Temples",
+    "location": "Kanchipuram, Tamil Nadu",
+    "portal": {
+      "name": "TN HRCE Portal",
+      "link": "https://hrce.tn.gov.in"
+    },
+    "tips": [
+      "Kanchipuram is broadly divided into Shiva Kanchi and Vishnu Kanchi.",
+      "Must visit Kamakshi Amman, Ekambareswarar, and Varadharaja Perumal.",
+      "Famous for Kanchipuram silk sarees—buy only from certified weaver societies."
+    ],
+    "food": {
+      "budget": [
+        "Local Udupi Hotels",
+        "Sri Krishna Bhavan"
+      ],
+      "mid": [
+        "Saravana Bhavan Kanchipuram",
+        "Upahara Darshini"
+      ],
+      "fine": [
+        "Dining at Regency Kanchipuram"
+      ]
+    },
+    "stay": {
+      "budget": [
+        "Pinetree Lodge",
+        "Vasanth Villa"
+      ],
+      "mid": [
+        "SBK Park Inn",
+        "AKG Lodge"
+      ],
+      "premium": [
+        "Regency Kanchipuram by GRT Hotels"
+      ]
+    },
+    "routes": {
+      "hyderabad": {
+        "train": {
+          "badge": "CJ / CGL",
+          "dest": "Kanchipuram/Chengalpattu",
+          "name": "HYB -> CGL -> CJ",
+          "time": "~14h+",
+          "price": "₹600 - ₹2,500"
+        },
+        "bus": {
+          "badge": "MGBS",
+          "dest": "Kanchipuram",
+          "name": "Direct or via Chennai",
+          "time": "~13h+",
+          "price": "₹1,200+"
+        },
+        "flight": {
+          "badge": "MAA (Chennai)",
+          "dest": "MAA",
+          "name": "HYD -> MAA Flights (70km to Kanchi)",
+          "time": "~1h 15m Flight + 1.5h Drive",
+          "price": "₹4,500+"
+        },
+        "road": {
+          "badge": "~650 km Drive",
+          "name": "Via NH16",
+          "time": "~11 hours continuous drive",
+          "stops": [
+            "Hyderabad",
+            "Vijayawada",
+            "Ongole",
+            "Nellore",
+            "Kanchipuram"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Kanchi Temple Trail",
+            "price": "₹12,000/pp",
+            "desc": "Flights + 2 Nights Heritage Stay."
+          }
+        ]
+      },
+      "tandur": {
+        "train": {
+          "badge": "CJ",
+          "dest": "CJ",
+          "name": "Via Secunderabad/Chennai",
+          "time": "~18h total",
+          "price": "₹800 - ₹3,000"
+        },
+        "bus": {
+          "badge": "TDU",
+          "dest": "Kanchipuram",
+          "name": "Via HYD/Chennai",
+          "time": "~18h total",
+          "price": "₹1,800+"
+        },
+        "flight": {
+          "badge": "via HYD",
+          "dest": "MAA",
+          "name": "Drive to HYD -> MAA Flight",
+          "time": "~5h total duration",
+          "price": "₹6,000+"
+        },
+        "road": {
+          "badge": "~750 km Drive",
+          "name": "Tandur to NH16 Route",
+          "time": "~13 hours drive",
+          "stops": [
+            "Tandur",
+            "Hyderabad ORR",
+            "Vijayawada",
+            "Kanchipuram"
+          ]
+        },
+        "packages": [
+          {
+            "title": "Silk & Shrines",
+            "price": "₹14,000/pp",
+            "desc": "Includes pickup from Tandur."
+          }
+        ]
+      }
+    }
+  }
+}

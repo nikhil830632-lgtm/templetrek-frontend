@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner Tool - TempleTrek</title>
+
+    <meta property="og:title" content="TempleTrek - Plan Your Pilgrimage">
+    <meta property="og:description" content="Budget-friendly temple travel planner in India">
+    <meta property="og:image" content="assets/hero-bg.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-om logo-icon"></i>
+                TempleTrek
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="temples.html">Destinations</a>
+                <a href="planner.html" class="active">Plan Trip</a>
+                <a href="directory.html">Food & Stays</a>
+                <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Login / Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <section class="section-padding planner-section" style="padding-top: 8rem; min-height: 100vh;">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h1 class="section-title">Trip Planner Tool</h1>
+                <p class="section-subtitle">A step-by-step trip planner so you can customize and calculate costs.</p>
+            </div>
+
+            <div class="planner-grid">
+                <!-- Planner Form -->
+                <div class="planner-form-card">
+                    <form id="tripPlanner">
+
+                        <!-- Step 1 -->
+                        <div class="form-group">
+                            <label for="templeSelect"><i class="fa-solid fa-location-dot"></i> Step 1: Choose
+                                Temple</label>
+                            <select id="templeSelect" required>
+                                <option value="" disabled selected>Select a destination</option>
+                            </select>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="form-group-row">
+                            <div class="form-group half-width">
+                                <label for="travelMode"><i class="fa-solid fa-train-tram"></i> Travel Mode
+                                    (Roundtrip)</label>
+                                <select id="travelMode" required>
+                                    <option value="Train_Sleeper">Train (Sleeper) - approx ₹800</option>
+                                    <option value="Train_3AC">Train (3AC) - approx ₹1800</option>
+                                    <option value="Bus_NonAC">Bus (Non AC) - approx ₹1000</option>
+                                    <option value="Bus_AC">Bus (AC Volvo) - approx ₹2000</option>
+                                    <option value="Flight">Flight (Economy) - approx ₹6000</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group half-width">
+                                <label for="tripDays"><i class="fa-regular fa-calendar-days"></i> Number of Days</label>
+                                <input type="number" id="tripDays" min="1" max="14" value="2" required>
+                            </div>
+
+                            <div class="form-group half-width">
+                                <label for="companions"><i class="fa-solid fa-users"></i> Travelers</label>
+                                <input type="number" id="companions" min="1" max="10" value="1" required>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-bed"></i> Step 3: Choose Stay Type</label>
+                            <div class="radio-group">
+                                <label class="radio-card">
+                                    <input type="radio" name="stayType" value="Budget" checked>
+                                    <div class="card-content">
+                                        <h4>Budget</h4>
+                                        <span>₹500/night</span>
+                                        <small>Dharamshala/Hostel</small>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="stayType" value="Mid">
+                                    <div class="card-content">
+                                        <h4>Mid-Range</h4>
+                                        <span>₹1500/night</span>
+                                        <small>Comfortable Hotel</small>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="stayType" value="Premium">
+                                    <div class="card-content">
+                                        <h4>Premium</h4>
+                                        <span>₹3500/night</span>
+                                        <small>Luxury Resort</small>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-utensils"></i> Step 4: Add Meals Type</label>
+                            <div class="radio-group">
+                                <label class="radio-card">
+                                    <input type="radio" name="foodType" value="Budget" checked>
+                                    <div class="card-content">
+                                        <h4>Street/Temple Food</h4>
+                                        <span>₹300/day</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="foodType" value="Mid">
+                                    <div class="card-content">
+                                        <h4>Decent Restaurants</h4>
+                                        <span>₹700/day</span>
+                                    </div>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="foodType" value="Premium">
+                                    <div class="card-content">
+                                        <h4>Fine Dining</h4>
+                                        <span>₹1500/day</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn btn-primary" id="calculateBtn"
+                            style="width: 100%; padding: 1rem; font-size: 1.1rem; margin-top: 1rem;">Calculate Total
+                            Estimated Cost</button>
+                    </form>
+                </div>
+
+                <!-- Breakdown Receipt -->
+                <div class="receipt-card">
+                    <div class="receipt-header">
+                        <h3><i class="fa-solid fa-receipt"></i> Itinerary Breakdown</h3>
+                        <p id="receiptDest">Select a temple to begin</p>
+                    </div>
+
+                    <div class="receipt-body">
+                        <div class="receipt-item">
+                            <span class="item-name">Roundtrip Travel</span>
+                            <span class="item-cost" id="costTravel">₹0</span>
+                        </div>
+                        <div class="receipt-item">
+                            <span class="item-name" id="labelStay">Stay (0 nights)</span>
+                            <span class="item-cost" id="costStay">₹0</span>
+                        </div>
+                        <div class="receipt-item">
+                            <span class="item-name" id="labelFood">Food (0 days)</span>
+                            <span class="item-cost" id="costFood">₹0</span>
+                        </div>
+                        <div class="receipt-item">
+                            <span class="item-name">Local Transport (inc. auto/taxi)</span>
+                            <span class="item-cost" id="costLocal">₹0</span>
+                        </div>
+                    </div>
+
+                    <div class="receipt-footer">
+                        <div class="receipt-total">
+                            <span>Estimated Total</span>
+                            <span class="total-cost" id="totalCost">₹0</span>
+                        </div>
+                        <p class="disclaimer">*Costs are estimates and may vary based on actual season and availability.
+                            Excludes darshan tickets.</p>
+                        <button class="btn btn-secondary print-btn" onclick="window.print()"
+                            style="margin-top: 1rem; width: 100%;"><i class="fa-solid fa-print"></i> Save / Print
+                            Itinerary</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

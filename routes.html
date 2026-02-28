@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Routes from Hyderabad - TempleTrek</title>
+
+    <meta property="og:title" content="TempleTrek - Plan Your Pilgrimage">
+    <meta property="og:description" content="Budget-friendly temple travel planner in India">
+    <meta property="og:image" content="assets/hero-bg.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .route-header-card {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 3rem;
+            border-radius: var(--border-radius-lg);
+            margin-bottom: 3rem;
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .temple-route-section {
+            background: var(--surface);
+            border-radius: var(--border-radius-lg);
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .temple-route-section:hover {
+            border-color: rgba(255, 112, 67, 0.3);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .temple-route-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-bottom: 2px solid #F3F4F6;
+            padding-bottom: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .temple-route-title h2 {
+            font-size: 2rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .temple-route-title p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .mode-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .mode-card {
+            border: 1px solid #E5E7EB;
+            border-radius: var(--border-radius-md);
+            padding: 1.5rem;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mode-card:hover {
+            box-shadow: var(--shadow-sm);
+            transform: translateY(-3px);
+        }
+
+        .mode-card.fastest {
+            border-color: #3B82F6;
+            background: #EFF6FF;
+        }
+
+        .mode-card.cheapest {
+            border-color: #10B981;
+            background: #ECFDF5;
+        }
+
+        .mode-badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            padding: 0.3rem 0.8rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border-bottom-left-radius: var(--border-radius-sm);
+        }
+
+        .fastest .mode-badge {
+            background: #3B82F6;
+            color: white;
+        }
+
+        .cheapest .mode-badge {
+            background: #10B981;
+            color: white;
+        }
+
+        .mode-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .mode-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .mode-detail {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .mode-price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px dashed #D1D5DB;
+        }
+
+        @media (max-width: 768px) {
+            .temple-route-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar" style="background: var(--surface);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-om logo-icon"></i>
+                TempleTrek
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="temples.html">Destinations</a>
+                <a href="planner.html">Plan Trip</a>
+                <a href="directory.html">Food & Stays</a>
+                <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Login / Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div style="padding-top: 8rem; min-height: 100vh; background: var(--bg-color);">
+        <div class="container">
+
+            <!-- Header -->
+            <div class="route-header-card">
+                <h1 style="font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 1rem;">Temple Routes
+                    from Hyderabad</h1>
+                <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto; opacity: 0.9;">Compare flight, train, and
+                    bus options for major pilgrimage destinations originating from Hyderabad.</p>
+            </div>
+
+            <!-- 1. Kashi Vishwanath -->
+            <section class="temple-route-section">
+                <div class="temple-route-header">
+                    <div class="temple-route-title">
+                        <h2>Kashi Vishwanath Temple</h2>
+                        <p><i class="fa-solid fa-location-arrow"></i> Hyderabad to Varanasi (≈ 1,200 km)</p>
+                    </div>
+                    <div>
+                        <a href="planner.html" class="btn btn-secondary">Plan this Trip <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="mode-grid">
+                    <!-- Flight -->
+                    <div class="mode-card fastest">
+                        <div class="mode-badge"><i class="fa-solid fa-bolt"></i> FASTEST</div>
+                        <i class="fa-solid fa-plane mode-icon"></i>
+                        <h3 class="mode-title">Flight</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-plane-departure"></i> HYD → VNS (Varanasi
+                            Airport)</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~4 hours (Direct/1-stop)</div>
+                        <div class="mode-price">₹7,600 – ₹14,000</div>
+                    </div>
+
+                    <!-- Train -->
+                    <div class="mode-card cheapest">
+                        <div class="mode-badge"><i class="fa-solid fa-piggy-bank"></i> CHEAPEST</div>
+                        <i class="fa-solid fa-train mode-icon"></i>
+                        <h3 class="mode-title">Train</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-train-subway"></i> Secunderabad / HYB → Varanasi
+                        </div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~29 hours</div>
+                        <div class="mode-price">₹950 – ₹6,000</div>
+                    </div>
+
+                    <!-- Road/Bus -->
+                    <div class="mode-card">
+                        <i class="fa-solid fa-bus mode-icon"></i>
+                        <h3 class="mode-title">Road / Bus</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-route"></i> Highway Drive (NH)</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~17-18 hours continuous drive</div>
+                        <div class="mode-price">Fuel/Bus varies</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Ramanathaswamy Temple -->
+            <section class="temple-route-section">
+                <div class="temple-route-header">
+                    <div class="temple-route-title">
+                        <h2>Ramanathaswamy Temple</h2>
+                        <p><i class="fa-solid fa-location-arrow"></i> Hyderabad to Rameswaram (≈ 1,000 km)</p>
+                    </div>
+                    <div>
+                        <a href="planner.html" class="btn btn-secondary">Plan this Trip <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="mode-grid">
+                    <!-- Flight -->
+                    <div class="mode-card fastest">
+                        <div class="mode-badge"><i class="fa-solid fa-bolt"></i> FASTEST</div>
+                        <i class="fa-solid fa-plane mode-icon"></i>
+                        <h3 class="mode-title">Flight + Road</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-plane-departure"></i> HYD → IXM (Madurai Airport)
+                        </div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~6 hours (Flight + 175km Taxi)
+                        </div>
+                        <div class="mode-price">₹6,500+</div>
+                    </div>
+
+                    <!-- Train -->
+                    <div class="mode-card cheapest">
+                        <div class="mode-badge"><i class="fa-solid fa-piggy-bank"></i> CHEAPEST</div>
+                        <i class="fa-solid fa-train mode-icon"></i>
+                        <h3 class="mode-title">Train</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-train-subway"></i> HYB → Rameswaram (via Madurai)
+                        </div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~22-24 hours</div>
+                        <div class="mode-price">₹850 – ₹3,500</div>
+                    </div>
+
+                    <!-- Bus -->
+                    <div class="mode-card">
+                        <i class="fa-solid fa-bus mode-icon"></i>
+                        <h3 class="mode-title">Bus</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-route"></i> Via Bangalore / Madurai transfers
+                        </div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~22-24 hours</div>
+                        <div class="mode-price">₹2,000 – ₹4,500</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Dwarkadhish Temple -->
+            <section class="temple-route-section">
+                <div class="temple-route-header">
+                    <div class="temple-route-title">
+                        <h2>Dwarkadhish Temple</h2>
+                        <p><i class="fa-solid fa-location-arrow"></i> Hyderabad to Dwarka (≈ 1,150 km)</p>
+                    </div>
+                    <div>
+                        <a href="planner.html" class="btn btn-secondary">Plan this Trip <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="mode-grid">
+                    <!-- Flight -->
+                    <div class="mode-card fastest">
+                        <div class="mode-badge"><i class="fa-solid fa-bolt"></i> FASTEST</div>
+                        <i class="fa-solid fa-plane mode-icon"></i>
+                        <h3 class="mode-title">Flight + Taxi</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-plane-departure"></i> HYD → JGA (Jamnagar
+                            Airport)</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~5-6 hours (inc 50km road to
+                            Dwarka)</div>
+                        <div class="mode-price">₹8,000+</div>
+                    </div>
+
+                    <!-- Train -->
+                    <div class="mode-card">
+                        <i class="fa-solid fa-train mode-icon"></i>
+                        <h3 class="mode-title">Direct Train</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-train-subway"></i> HYB → Dwarka (e.g. RMM OKHA
+                            EXP)</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~33 hours (1d 9h)</div>
+                        <div class="mode-price">₹900 – ₹4,200</div>
+                    </div>
+
+                    <!-- Bus -->
+                    <div class="mode-card cheapest">
+                        <div class="mode-badge"><i class="fa-solid fa-piggy-bank"></i> CHEAPEST</div>
+                        <i class="fa-solid fa-bus mode-icon"></i>
+                        <h3 class="mode-title">Bus Connect</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-route"></i> Via Solapur → Ahmedabad</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~30-35 hours</div>
+                        <div class="mode-price">₹1,500 – ₹3,000</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Jagannath Temple -->
+            <section class="temple-route-section">
+                <div class="temple-route-header">
+                    <div class="temple-route-title">
+                        <h2>Puri Jagannath Temple</h2>
+                        <p><i class="fa-solid fa-location-arrow"></i> Hyderabad to Puri (≈ 1,200+ km)</p>
+                    </div>
+                    <div>
+                        <a href="planner.html" class="btn btn-secondary">Plan this Trip <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="mode-grid">
+                    <!-- Flight -->
+                    <div class="mode-card fastest">
+                        <div class="mode-badge"><i class="fa-solid fa-bolt"></i> FASTEST</div>
+                        <i class="fa-solid fa-plane mode-icon"></i>
+                        <h3 class="mode-title">Flight + Road</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-plane-departure"></i> HYD → BBI (Bhubaneswar
+                            Airport)</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~2h flight + 60km road to Puri
+                        </div>
+                        <div class="mode-price">₹4,500+</div>
+                    </div>
+
+                    <!-- Train -->
+                    <div class="mode-card cheapest">
+                        <div class="mode-badge"><i class="fa-solid fa-piggy-bank"></i> CHEAPEST</div>
+                        <i class="fa-solid fa-train mode-icon"></i>
+                        <h3 class="mode-title">Direct Train</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-train-subway"></i> HYB → Puri Junction</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~21 hours</div>
+                        <div class="mode-price">₹650 – ₹3,200</div>
+                    </div>
+
+                    <!-- Bus -->
+                    <div class="mode-card">
+                        <i class="fa-solid fa-bus mode-icon"></i>
+                        <h3 class="mode-title">Bus Route</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-route"></i> Via Vijayawada / Visakhapatnam</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~24 hours</div>
+                        <div class="mode-price">₹2,200+</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Satyanarayana Temple -->
+            <section class="temple-route-section">
+                <div class="temple-route-header">
+                    <div class="temple-route-title">
+                        <h2>Satyanarayana Swamy Temple</h2>
+                        <p><i class="fa-solid fa-location-arrow"></i> Hyderabad to Annavaram (≈ 480 km)</p>
+                    </div>
+                    <div>
+                        <a href="planner.html" class="btn btn-secondary">Plan this Trip <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="mode-grid">
+                    <!-- Train -->
+                    <div class="mode-card fastest">
+                        <div class="mode-badge" style="background:var(--primary);"><i class="fa-solid fa-star"></i>
+                            RECOMMENDED</div>
+                        <i class="fa-solid fa-train mode-icon"></i>
+                        <h3 class="mode-title">Train</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-train-subway"></i> HYB → Annavaram Station</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~9-10 hours (Overnight)</div>
+                        <div class="mode-price">₹450 – ₹1,800</div>
+                    </div>
+
+                    <!-- Bus -->
+                    <div class="mode-card">
+                        <i class="fa-solid fa-bus mode-icon"></i>
+                        <h3 class="mode-title">Bus</h3>
+                        <div class="mode-detail"><i class="fa-solid fa-route"></i> APSRTC / Private Sleepers via
+                            Rajahmundry</div>
+                        <div class="mode-detail"><i class="fa-regular fa-clock"></i> ~10 hours</div>
+                        <div class="mode-price">₹800 – ₹1,900</div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tirumala Tirupati - Temple Guide | TempleTrek</title>
+
+    <meta property="og:title" content="TempleTrek - Plan Your Pilgrimage">
+    <meta property="og:description" content="Budget-friendly temple travel planner in India">
+    <meta property="og:image" content="assets/hero-bg.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .detail-hero {
+            height: 60vh;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.8)), url('assets/tirupati.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: flex-end;
+            padding-bottom: 3rem;
+            color: white;
+        }
+
+        .temple-meta {
+            display: flex;
+            gap: 2rem;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .temple-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-top: -3rem;
+        }
+
+        .main-card {
+            background: var(--surface);
+            border-radius: var(--border-radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 2rem;
+        }
+
+        .info-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .info-section h2 {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            border-bottom: 2px solid #F3F4F6;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.5rem;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.8rem;
+        }
+
+        .info-section h2 i {
+            color: var(--primary);
+        }
+
+        .cost-box {
+            background: #F9FAFB;
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem;
+            border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+            margin-bottom: 1rem;
+        }
+
+        .cost-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .cost-card {
+            background: white;
+            border: 1px solid #E5E7EB;
+            border-radius: var(--border-radius-md);
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .cost-card h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .cost-number {
+            font-size: 2rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: var(--border-radius-sm);
+        }
+
+        .sidebar-widget {
+            background: var(--surface);
+            border-radius: var(--border-radius-md);
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 2rem;
+        }
+
+        .sidebar-widget h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            border-bottom: 1px solid #E5E7EB;
+            padding-bottom: 0.5rem;
+        }
+
+        .tips-list li {
+            margin-bottom: 1rem;
+            display: flex;
+            gap: 0.75rem;
+            align-items: flex-start;
+        }
+
+        .tips-list i {
+            color: #10B981;
+            margin-top: 0.25rem;
+        }
+
+        @media (max-width: 992px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cost-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar" style="background: var(--surface);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-om logo-icon"></i>
+                TempleTrek
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="temples.html" class="active">Destinations</a>
+                <a href="planner.html">Plan Trip</a>
+                <a href="directory.html">Food & Stays</a>
+                <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Login / Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="detail-hero">
+        <div class="container">
+            <h1 id="templeHeroName" style="font-size: 4rem; color: white;">Tirumala Tirupati</h1>
+            <div class="temple-meta">
+                <span id="templeHeroLocation"><i class="fa-solid fa-location-dot"></i> Andhra Pradesh, India</span>
+                <span><i class="fa-regular fa-clock"></i> Timings: 3:00 AM - 1:30 AM</span>
+                <span><i class="fa-solid fa-users"></i> ~80,000 daily visitors</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container content-grid">
+        <!-- Left Column (Main Info) -->
+        <div class="main-card">
+
+            <!-- Highlights & Intro -->
+            <section class="info-section">
+                <h2><i class="fa-solid fa-camera-retro"></i> Gallery & Highlights</h2>
+                <p style="margin-bottom: 1.5rem; font-size: 1.1rem; line-height: 1.8;">
+                    Nestled within the lush Seshachalam hills spread across seven peaks, Tirumala represents peace,
+                    surrender, and devotion. It is globally acclaimed as the richest and most-visited Hindu temple,
+                    serving as the celestial abode of Lord Venkateswara (Balaji).
+                </p>
+                <div class="gallery-grid">
+                    <img src="assets/tirupati.jpg" class="gallery-img" alt="Main Gopuram" loading="lazy">
+                    <img src="assets/hero-bg.jpg" class="gallery-img" alt="View from hills" loading="lazy">
+                </div>
+            </section>
+
+            <!-- How to Reach -->
+            <section class="info-section">
+                <h2><i class="fa-solid fa-map-location-dot"></i> How to Reach</h2>
+
+                <div class="travel-tabs" id="travelTabs">
+                    <div class="travel-tab active" data-tab="train">
+                        <i class="fa-solid fa-train"></i> Trains
+                    </div>
+                    <div class="travel-tab" data-tab="bus">
+                        <i class="fa-solid fa-bus"></i> Buses
+                    </div>
+                    <div class="travel-tab" data-tab="road">
+                        <i class="fa-solid fa-car"></i> Road Map
+                    </div>
+                    <div class="travel-tab" data-tab="flight">
+                        <i class="fa-solid fa-plane"></i> Flights
+                    </div>
+                </div>
+
+
+                <div
+                    style="background: #FFF0ED; border: 1px solid rgba(255,112,67,0.3); padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+                    <strong style="color: var(--primary-dark); font-size: 1.1rem;"><i
+                            class="fa-solid fa-street-view"></i> Plan your journey from:</strong>
+                    <select id="originCitySelect"
+                        style="padding: 0.6rem 1.2rem; border-radius: 5px; border: 2px solid var(--primary); outline: none; font-weight: bold; cursor: pointer; background: white; font-size: 1rem;">
+                        <option value="hyderabad" selected>Hyderabad</option>
+                        <option value="tandur">Tandur</option>
+                        <option value="mumbai">Mumbai</option>
+                        <option value="delhi">Delhi</option>
+                        <option value="bangalore">Bangalore</option>
+                        <option value="chennai">Chennai</option>
+                    </select>
+                </div>
+
+                <!-- Train Routes -->
+                <div class="travel-content active" id="tab-train">
+                    <div id="trainRoutesContainer">
+                        <div style="margin-bottom: 1rem;">
+                            <span class="station-badge">TPTY (Tirupati Main)</span>
+                            <span class="station-badge">RU (Renigunta Jn - 9km)</span>
+                        </div>
+
+                        <div class="route-card">
+                            <div class="route-points">
+                                <div class="route-point">
+                                    <h4>Hyderabad</h4>
+                                    <span>HYB / SC</span>
+                                </div>
+                                <div class="route-line"><i class="fa-solid fa-train"></i></div>
+                                <div class="route-point">
+                                    <h4>Tirupati</h4>
+                                    <span>TPTY</span>
+                                </div>
+                            </div>
+                            <div class="route-details">
+                                <h4 style="font-size: 1rem; color: var(--text-dark);">Narayanadri SF Express</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);"><i
+                                        class="fa-regular fa-clock"></i>
+                                    ~11h 30m • Overnight Journey</p>
+                            </div>
+                            <div class="route-price">
+                                <span class="price">₹600 - ₹1,500</span>
+                                <a href="#" class="btn btn-primary"
+                                    style="padding: 0.4rem 1rem; font-size: 0.85rem; margin-top: 0.5rem;">Check Seat
+                                    Availability</a>
+                            </div>
+                        </div>
+
+                        <div class="route-card">
+                            <div class="route-points">
+                                <div class="route-point">
+                                    <h4>Pune</h4>
+                                    <span>PUNE</span>
+                                </div>
+                                <div class="route-line"><i class="fa-solid fa-train"></i></div>
+                                <div class="route-point">
+                                    <h4>Tirupati</h4>
+                                    <span>RU / TPTY</span>
+                                </div>
+                            </div>
+                            <div class="route-details">
+                                <h4 style="font-size: 1rem; color: var(--text-dark);">Kanyakumari Exp</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);"><i
+                                        class="fa-regular fa-clock"></i>
+                                    ~16h 45m</p>
+                            </div>
+                            <div class="route-price">
+                                <span class="price">₹750 - ₹2,100</span>
+                                <a href="#" class="btn btn-primary"
+                                    style="padding: 0.4rem 1rem; font-size: 0.85rem; margin-top: 0.5rem;">Check Seat
+                                    Availability</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bus Routes -->
+                <div class="travel-content" id="tab-bus">
+                    <div id="busRoutesContainer">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+
+                <!-- Road Maps Routes -->
+                <div class="travel-content" id="tab-road">
+                    <div id="roadRoutesContainer">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+
+                <!-- Flight Routes -->
+                <div class="travel-content" id="tab-flight">
+                    <div id="flightRoutesContainer">
+                        <div style="margin-bottom: 1rem;">
+                            <span class="station-badge">TIR (Tirupati Airport - 14km)</span>
+                        </div>
+
+                        <div class="route-card">
+                            <div class="route-points">
+                                <div class="route-point">
+                                    <h4>Hyderabad</h4>
+                                    <span>HYD</span>
+                                </div>
+                                <div class="route-line"><i class="fa-solid fa-plane"></i></div>
+                                <div class="route-point">
+                                    <h4>Tirupati</h4>
+                                    <span>TIR</span>
+                                </div>
+                            </div>
+                            <div class="route-details">
+                                <h4 style="font-size: 1rem; color: var(--text-dark);">Direct Economy Flights</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);"><i
+                                        class="fa-regular fa-clock"></i>
+                                    ~1h 10m • Indigo, Air India</p>
+                            </div>
+                            <div class="route-price">
+                                <span class="price">₹2,800+</span>
+                                <a href="https://www.makemytrip.com/flights/" target="_blank" class="btn btn-primary"
+                                    style="padding: 0.4rem 1rem; font-size: 0.85rem; margin-top: 0.5rem;"><i
+                                        class="fa-solid fa-plane-departure"></i> Book Flight Tickets</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Estimated Costs -->
+            <div class="cost-grid" style="margin-top: 2rem; margin-bottom: 2rem;">
+                <div class="cost-item">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    <div>
+                        <h4>Budget Trip</h4>
+                        <p>₹2,500 - ₹4,000 / person</p>
+                    </div>
+                </div>
+                <div class="cost-item">
+                    <i class="fa-solid fa-star"></i>
+                    <div>
+                        <h4>Premium Trip</h4>
+                        <p>₹8,000+ / person</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NEW Tour Packages Section -->
+            <div id="tourPackagesContainer"
+                style="background: linear-gradient(to right, rgba(255,112,67,0.1), rgba(255,112,67,0.02)); padding: 2rem; border-radius: 12px; border: 1px dashed var(--primary); margin-bottom: 3rem;">
+                <!-- Populated dynamically by JS -->
+            </div>
+
+            <!-- Stay Options -->
+            <section class="info-section">
+                <h2><i class="fa-solid fa-bed"></i> Stay Options</h2>
+                <div id="stayOptionsContainer">
+                    <!-- Populated dynamically by JS -->
+                </div>
+            </section>
+
+            <!-- Food -->
+            <section class="info-section">
+                <h2><i class="fa-solid fa-bowl-rice"></i> Best Local Food</h2>
+                <img src="assets/food.jpg"
+                    style="width:100%; height:250px; object-fit:cover; border-radius:8px; margin-bottom:1rem;" loading="lazy" alt="TempleTrek image">
+                <div id="foodOptionsContainer">
+                    <!-- Populated dynamically by JS -->
+                </div>
+            </section>
+
+            <!-- Estimated Costs -->
+            <section class="info-section">
+                <h2><i class="fa-solid fa-calculator"></i> Estimated Daily Costs (Per Person)</h2>
+                <p style="margin-bottom: 1rem; color: var(--text-muted);">Approximate totals including transport, stay,
+                    food, but excluding darshan ticket prices.</p>
+
+                <div class="cost-grid">
+                    <div class="cost-card">
+                        <h3>Backpacker</h3>
+                        <div class="cost-number">₹1,500</div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Bus/Train + TTD
+                            Free Stay + Annaprasadam</p>
+                    </div>
+                    <div class="cost-card"
+                        style="border-color: var(--primary); transform: scale(1.05); box-shadow: var(--shadow-md);">
+                        <h3>Family <span
+                                style="font-size:0.75rem; background:var(--accent); color:#000; padding:0.1rem 0.3rem; border-radius:4px;">Popular</span>
+                        </h3>
+                        <div class="cost-number" style="color:var(--text-dark);">₹3,500</div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">3AC Train + AC
+                            Hotel Room + Thali Meals</p>
+                    </div>
+                    <div class="cost-card">
+                        <h3>Luxury</h3>
+                        <div class="cost-number">₹8,000+</div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">Flight + 5-Star
+                            Stay + Special A-la-carte Dining</p>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top: 2rem;">
+                    <a href="planner.html" class="btn btn-primary">Customize Cost Calculator</a>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Right Column (Sidebar) -->
+        <div>
+            <div class="sidebar-widget" style="position: sticky; top: 100px;">
+                <h3 id="tipsHeader">📌 Important Tips & Rules</h3>
+                <ul class="tips-list" id="templeTipsList">
+                    <li><i class="fa-solid fa-check-circle"></i> <strong>Dress Code Strictly Checked:</strong>
+                        Men MUST wear Dhoti with shirt/kurta. Women MUST wear Saree or Chudidar with Dupatta. No
+                        jeans/shorts allowed.
+                    </li>
+                    <li><i class="fa-solid fa-check-circle"></i> <strong>When to Visit:</strong>
+                        The peak rush is in Summer (May) and Brahmotsavam (Sep/Oct). Best weather is November to
+                        February.
+                    </li>
+                    <li><i class="fa-solid fa-check-circle"></i> <strong>Darshan Tickets:</strong>
+                        Special Entry Darshan (₹300) must be booked exactly 2-3 months in advance via the official TTD
+                        portal.
+                    </li>
+                    <li><i class="fa-solid fa-check-circle"></i> <strong>No Electronics:</strong>
+                        Mobiles, laptops, and cameras are absolutely banned inside the main temple. Surrender them at
+                        specific locker rooms before entering the queue.
+                    </li>
+                </ul>
+                <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #E5E7EB;">
+                <div style="text-align:center;">
+                    <p style="margin-bottom: 1rem; font-weight: 500;">Ready to go?</p>
+                    <a href="#" id="portalBtn" class="btn btn-primary" style="width: 100%;">Book Darshan <i
+                            class="fa-solid fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

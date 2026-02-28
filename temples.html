@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Destinations - TempleTrek</title>
+
+    <meta property="og:title" content="TempleTrek - Plan Your Pilgrimage">
+    <meta property="og:description" content="Budget-friendly temple travel planner in India">
+    <meta property="og:image" content="assets/hero-bg.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .filter-bar {
+            background: var(--surface);
+            padding: 1.5rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-md);
+            display: flex;
+            gap: 1rem;
+            margin-top: -3rem;
+            position: relative;
+            z-index: 10;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .filter-search {
+            flex: 2;
+            display: flex;
+            align-items: center;
+            background: #F9FAFB;
+            border: 1px solid #E5E7EB;
+            border-radius: 50px;
+            padding: 0.75rem 1.5rem;
+        }
+
+        .filter-search input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 100%;
+            margin-left: 0.5rem;
+            font-family: inherit;
+        }
+
+        .filter-select {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            border: 1px solid #E5E7EB;
+            border-radius: 50px;
+            font-family: inherit;
+            background: #F9FAFB;
+            outline: none;
+            min-width: 150px;
+        }
+
+        .filter-select:focus {
+            border-color: var(--primary);
+        }
+
+        .destination-card .price-tag {
+            font-size: 1.15rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-om logo-icon"></i>
+                TempleTrek
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="temples.html" class="active">Destinations</a>
+                <a href="planner.html">Plan Trip</a>
+                <a href="directory.html">Food & Stays</a>
+                <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Login / Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header
+        style="padding: 10rem 0 6rem 0; background: linear-gradient(135deg, rgba(255,112,67,0.1), rgba(128,0,0,0.05));">
+        <div class="container text-center">
+            <h1 class="section-title">Explore Top Temple Destinations</h1>
+            <p class="section-subtitle" style="margin-bottom: 0;">Discover India's most beloved pilgrimages and their
+                estimated budget ranges.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="section-padding" style="background-color: var(--bg-color); padding-top: 0;">
+        <div class="container">
+
+            <!-- Filters -->
+            <div class="filter-bar">
+                <div class="filter-search">
+                    <i class="fa-solid fa-magnifying-glass" style="color: var(--text-muted);"></i>
+                    <input type="text" id="templeSearchInput" placeholder="Search city or temple...">
+                </div>
+                <select class="filter-select">
+                    <option value="">Budget</option>
+                    <option value="under5k">Under ₹5,000</option>
+                    <option value="5k_10k">₹5,000 - ₹10,000</option>
+                    <option value="above10k">Above ₹10,000</option>
+                </select>
+                <select class="filter-select">
+                    <option value="">Duration</option>
+                    <option value="weekend">1-2 Days</option>
+                    <option value="short">2-3 Days</option>
+                    <option value="long">3+ Days</option>
+                </select>
+                <select class="filter-select">
+                    <option value="">Region</option>
+                    <option value="north">North India</option>
+                    <option value="south">South India</option>
+                    <option value="east">East India</option>
+                    <option value="west">West India</option>
+                </select>
+            </div>
+
+            <div class="destinations-grid" style="margin-top: 4rem;">
+
+                <!-- 1. Tirupati -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="assets/tirupati.jpg" alt="Tirupati Balaji" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Tirupati Balaji</h3>
+                        <p><strong>Venkateswara Temple</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Tirupati, Andhra Pradesh</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 2-3 days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹2,000</span>
+                            <a href="temple-detail.html?id=tirupati"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Kashi Vishwanath -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1561359313-0639aad49ca6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Kashi Vishwanath" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Kashi Vishwanath</h3>
+                        <p><strong>Shiva Temple & Ghats</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Varanasi, Uttar Pradesh</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 2 days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹3,000</span>
+                            <a href="temple-detail.html?id=kashi"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Ramanathaswamy -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1596422846543-74c6c2cd51b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Ramanathaswamy" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Ramanathaswamy</h3>
+                        <p><strong>Char Dham Pilgrimage</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Rameshwaram, Tamil Nadu</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 3 days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹4,000</span>
+                            <a href="temple-detail.html?id=ramanathaswamy"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Jagannath -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1627916533722-b51c33f21b71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Jagannath Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Puri Jagannath</h3>
+                        <p><strong>Char Dham Pilgrimage</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Puri, Odisha</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 2-3 days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹3,500</span>
+                            <a href="temple-detail.html?id=puri"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Vaishno Devi -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Vaishno Devi Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Vaishno Devi</h3>
+                        <p><strong>Mountain Trek Shrine</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Katra, Jammu & Kashmir</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 2-3 days
+                            + trek</p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹6,000</span>
+                            <a href="temple-detail.html?id=vaishno"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Dwarkadhish -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1623880629737-01e469d76c8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Dwarkadhish Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Dwarkadhish Temple</h3>
+                        <p><strong>Lord Krishna's Kingdom</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Dwarka, Gujarat</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 2 days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹3,000</span>
+                            <a href="temple-detail.html?id=dwarkadhish"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Brihadeeswara -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="assets/hero-bg.jpg" alt="Brihadeeswara Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Brihadeeswara Temple</h3>
+                        <p><strong>Chola Architecture Marvel</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Thanjavur, Tamil Nadu</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 2 days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹3,000</span>
+                            <a href="temple-detail.html?id=brihadeeswara"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Badrinath -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1626714486518-8fc586321ee0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Badrinath Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Badrinath Temple</h3>
+                        <p><strong>Himalayan Char Dham</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Uttarakhand</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 4+ days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹10,000+</span>
+                            <a href="temple-detail.html?id=badrinath"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Kanchipuram -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Kanchipuram Temples" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Kanchipuram Temples</h3>
+                        <p><strong>City of Thousand Temples</strong><br><i class="fa-solid fa-location-dot"
+                                style="width: 16px;"></i> Tamil Nadu</p>
+                        <p style="margin-top: 0.5rem"><i class="fa-regular fa-clock" style="width: 16px;"></i> 2 days
+                        </p>
+                        <div class="destination-footer">
+                            <span class="price-tag">From ₹2,500</span>
+                            <a href="temple-detail.html?id=kanchipuram"
+                                style="color: var(--primary); font-size: 0.95rem; font-weight: 600;">View Plan <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Temple Trip - Best Stays & Clear Costs</title>
+
+    <meta property="og:title" content="TempleTrek - Plan Your Pilgrimage">
+    <meta property="og:description" content="Budget-friendly temple travel planner in India">
+    <meta property="og:image" content="assets/hero-bg.jpg">
+    <meta property="og:type" content="website">
+
+    <meta name="description"
+        content="Plan your perfect temple trip in India with precise cost estimates, budget stays, and the best local food guides. Your ultimate spiritual journey begins here.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-om logo-icon"></i>
+                TempleTrek
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="temples.html">Destinations</a>
+                <a href="planner.html">Plan Trip</a>
+                <a href="directory.html">Food & Stays</a>
+                <a href="login.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">Login / Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <img src="assets/hero-bg.jpg" alt="Sunrise over majestic South Indian temple" loading="lazy">
+        </div>
+        <div class="container hero-content">
+            <h1>Plan Your Divine Journey</h1>
+            <p>Discover the best stays, cheap local eats & clear travel costs for your ultimate temple trip.</p>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass" style="color: var(--text-muted); margin-left: 1rem;"></i>
+                <input type="text" placeholder="Enter temple name, location, or budget..." id="heroSearch">
+                <button class="btn btn-primary"
+                    onclick="window.location.href='temples.html?q=' + encodeURIComponent(document.getElementById('heroSearch').value)">Search</button>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- Travel Price & Route Examples -->
+    <section class="section-padding" style="background-color: white;">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Popular Routes & Estimates</h2>
+                <p class="section-subtitle">Discover common starting points and estimated tour package costs.</p>
+            </div>
+
+            <div style="overflow-x: auto;">
+                <table
+                    style="width: 100%; border-collapse: collapse; text-align: left; box-shadow: var(--shadow-sm); border-radius: var(--border-radius-md); overflow: hidden;">
+                    <thead>
+                        <tr style="background: var(--surface); border-bottom: 2px solid #E5E7EB;">
+                            <th style="padding: 1rem 1.5rem; color: var(--text-dark);">From City</th>
+                            <th style="padding: 1rem 1.5rem; color: var(--text-dark);">Temple / Route</th>
+                            <th style="padding: 1rem 1.5rem; color: var(--text-dark);">Price Estimate</th>
+                            <th style="padding: 1rem 1.5rem; text-align: right;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #E5E7EB; background: #F9FAFB;">
+                            <td style="padding: 1.5rem;"><span class="station-badge" style="margin:0;"><i
+                                        class="fa-solid fa-location-dot"></i> Delhi</span></td>
+                            <td style="padding: 1.5rem; font-weight: 500;">Varanasi (Temple Tour)</td>
+                            <td style="padding: 1.5rem; color: var(--primary); font-weight: 600;">₹31,500+</td>
+                            <td style="padding: 1.5rem; text-align: right;"><a href="planner.html"
+                                    class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View
+                                    Plan <i class="fa-solid fa-arrow-right"></i></a></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #E5E7EB;">
+                            <td style="padding: 1.5rem;"><span class="station-badge" style="margin:0;"><i
+                                        class="fa-solid fa-location-dot"></i> Delhi</span></td>
+                            <td style="padding: 1.5rem; font-weight: 500;">South India Temple Tour</td>
+                            <td style="padding: 1.5rem; color: var(--primary); font-weight: 600;">₹35,000+</td>
+                            <td style="padding: 1.5rem; text-align: right;"><a href="planner.html"
+                                    class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View
+                                    Plan <i class="fa-solid fa-arrow-right"></i></a></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #E5E7EB; background: #F9FAFB;">
+                            <td style="padding: 1.5rem;"><span class="station-badge" style="margin:0;"><i
+                                        class="fa-solid fa-location-dot"></i> Mumbai</span></td>
+                            <td style="padding: 1.5rem; font-weight: 500;">South India Pilgrimage</td>
+                            <td style="padding: 1.5rem; color: var(--primary); font-weight: 600;">₹20,500+</td>
+                            <td style="padding: 1.5rem; text-align: right;"><a href="planner.html"
+                                    class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View
+                                    Plan <i class="fa-solid fa-arrow-right"></i></a></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #E5E7EB;">
+                            <td style="padding: 1.5rem;"><span class="station-badge" style="margin:0;"><i
+                                        class="fa-solid fa-location-dot"></i> Ahmedabad</span></td>
+                            <td style="padding: 1.5rem; font-weight: 500;">Dwarka / Somnath</td>
+                            <td style="padding: 1.5rem; color: var(--primary); font-weight: 600;">₹8,900 – ₹16,900</td>
+                            <td style="padding: 1.5rem; text-align: right;"><a href="planner.html"
+                                    class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View
+                                    Plan <i class="fa-solid fa-arrow-right"></i></a></td>
+                        </tr>
+                        <tr style="background: #F9FAFB;">
+                            <td style="padding: 1.5rem;"><span class="station-badge" style="margin:0;"><i
+                                        class="fa-solid fa-location-dot"></i> Indore</span></td>
+                            <td style="padding: 1.5rem; font-weight: 500;">Budget Temple Circuit</td>
+                            <td style="padding: 1.5rem; color: var(--primary); font-weight: 600;">~₹10,000</td>
+                            <td style="padding: 1.5rem; text-align: right;"><a href="planner.html"
+                                    class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.85rem;">View
+                                    Plan <i class="fa-solid fa-arrow-right"></i></a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p style="text-align: center; margin-top: 1.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                <i class="fa-solid fa-lightbulb" style="color: var(--accent);"></i> Tip: Use our fully interactive Trip
+                Planner to map your exact custom routes and dates!
+            </p>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section class="section-padding" style="background-color: var(--bg-color);">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Popular Pilgrimages</h2>
+                <p class="section-subtitle">Explore sacred destinations loved by millions of devotees.</p>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Card 1 -->
+                <a href="temple-detail.html?id=tirupati" class="destination-card">
+                    <div class="destination-badge"><i class="fa-solid fa-star" style="color:var(--accent)"></i> Top
+                        Rated</div>
+                    <div class="destination-img">
+                        <img src="assets/tirupati.jpg" alt="Tirumala Tirupati Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Tirumala Tirupati</h3>
+                        <p>The spiritual capital of Andhra Pradesh, abode of Lord Venkateswara nestled in the lush
+                            Seshachalam Hills.</p>
+                        <div class="destination-footer">
+                            <span class="price-tag">Starts at ₹3,500</span>
+                            <span style="color: var(--primary); font-size: 0.9rem; font-weight: 500;">View Details <i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="#" class="destination-card">
+                    <div class="destination-badge"><i class="fa-solid fa-fire" style="color:var(--accent)"></i> Trending
+                    </div>
+                    <div class="destination-img">
+                        <img src="assets/srisailam.jpg" alt="Srisailam Mallikarjuna Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Srisailam</h3>
+                        <p>Home to one of the 12 Jyotirlingas, peacefully located in the dense Nallamala forest beside
+                            the Krishna river.</p>
+                        <div class="destination-footer">
+                            <span class="price-tag">Starts at ₹2,800</span>
+                            <span style="color: var(--primary); font-size: 0.9rem; font-weight: 500;">View Details <i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="#" class="destination-card">
+                    <div class="destination-img">
+                        <img src="assets/hero-bg.jpg" alt="Madurai Meenakshi Temple" loading="lazy">
+                    </div>
+                    <div class="destination-content">
+                        <h3>Madurai Meenakshi</h3>
+                        <p>An architectural marvel in Tamil Nadu known for its towering gopurams and vibrant, colorful
+                            carvings.</p>
+                        <div class="destination-footer">
+                            <span class="price-tag">Starts at ₹4,000</span>
+                            <span style="color: var(--primary); font-size: 0.9rem; font-weight: 500;">View Details <i
+                                    class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="temples.html" class="btn btn-secondary">View All Destinations <i
+                        class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Planner -->
+    <section class="section-padding"
+        style="background: linear-gradient(135deg, rgba(255,112,67,0.1), rgba(128,0,0,0.05));">
+        <div class="container text-center">
+            <h2 class="section-title">Know Your Costs Before You Go</h2>
+            <p class="section-subtitle"
+                style="margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">Use our
+                interactive planner to calculate your exact expenses including travel, room stays, local transport, and
+                food.</p>
+            <a href="planner.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 1rem 2.5rem;">Try Trip
+                Calculator</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="flex: 2;">
+                    <a href="index.html" class="logo" style="color: white; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-om logo-icon"></i>
+                        TempleTrek
+                    </a>
+                    <p style="color: rgba(255,255,255,0.8); max-width: 300px; margin-bottom: 1.5rem;">
+                        Helping budget travelers plan better, cheaper, and more organized temple trips across India.
+                    </p>
+                    <div style="display: flex; gap: 1rem; font-size: 1.2rem;">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="temples.html">All Destinations</a></li>
+                        <li><a href="planner.html">Cost Calculator</a></li>
+                        <li><a href="directory.html">Budget Stays</a></li>
+                        <li><a href="directory.html#food">Local Food Guide</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Travel Blog</a></li>
+                        <li><a href="#">Trip Stories</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Support</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 TempleTrek - All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

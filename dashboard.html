@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - TempleTrek</title>
+
+    <meta property="og:title" content="TempleTrek - Plan Your Pilgrimage">
+    <meta property="og:description" content="Budget-friendly temple travel planner in India">
+    <meta property="og:image" content="assets/hero-bg.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const user = JSON.parse(localStorage.getItem("user"));
+            if (!user) {
+                window.location.href = "login.html";
+            }
+        });
+    </script>
+    <style>
+        .dashboard-layout {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            min-height: 100vh;
+            background: #F3F4F6;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: var(--surface);
+            border-right: 1px solid #E5E7EB;
+            padding: 2rem 0;
+            display: flex;
+            flex-direction: column;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+        }
+
+        .sidebar-logo {
+            padding: 0 2rem;
+            margin-bottom: 2rem;
+            font-size: 1.5rem;
+        }
+
+        .nav-item {
+            padding: 1rem 2rem;
+            color: var(--text-light);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            transition: var(--transition);
+            border-left: 3px solid transparent;
+        }
+
+        .nav-item:hover {
+            background: rgba(255, 112, 67, 0.05);
+            color: var(--primary);
+        }
+
+        .nav-item.active {
+            background: rgba(255, 112, 67, 0.1);
+            color: var(--primary-dark);
+            border-left-color: var(--primary);
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 2rem;
+            overflow-y: auto;
+        }
+
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .user-profile {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        /* Dashboard Grid Sections */
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .dash-card {
+            background: var(--surface);
+            border-radius: var(--border-radius-md);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .dash-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #E5E7EB;
+            padding-bottom: 0.5rem;
+        }
+
+        .dash-card-header h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.1rem;
+            color: var(--text-dark);
+        }
+
+        /* Lists */
+        .saved-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .saved-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .saved-img {
+            width: 60px;
+            height: 60px;
+            border-radius: var(--border-radius-sm);
+            object-fit: cover;
+        }
+
+        .saved-info h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .saved-info p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Badges & Pills */
+        .status-pill {
+            font-size: 0.75rem;
+            padding: 0.2rem 0.5rem;
+            border-radius: 50px;
+            background: #E0F2FE;
+            color: #0284C7;
+            font-weight: 600;
+        }
+
+        @media (max-width: 992px) {
+            .dashboard-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                display: none;
+                /* In a real app, this would be a drawer */
+            }
+
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <a href="index.html" class="logo sidebar-logo">
+                <i class="fa-solid fa-om logo-icon"></i>
+                TempleTrek
+            </a>
+            <a href="#" class="nav-item active"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="planner.html" class="nav-item"><i class="fa-solid fa-calculator"></i> Cost Calculator</a>
+            <a href="temples.html" class="nav-item"><i class="fa-solid fa-map-location-dot"></i> Explore</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-heart"></i> Saved Destinations</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+
+            <div style="margin-top: auto;">
+                <a href="index.html" class="nav-item"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div>
+                    <h1 style="font-family: 'Outfit', sans-serif; color: var(--text-dark); font-size: 1.8rem;">My Trips
+                    </h1>
+                    <p style="color: var(--text-muted);">Welcome back, let's plan your next spiritual journey.</p>
+                </div>
+                <div class="user-profile">
+                    <div style="text-align: right;">
+                        <div style="font-weight: 600; color: var(--text-dark);">Traveler</div>
+                        <div style="font-size: 0.8rem; color: var(--text-muted);">Free Plan</div>
+                    </div>
+                    <div class="avatar">T</div>
+                </div>
+            </header>
+
+            <!-- Action Banner -->
+            <div
+                style="background: linear-gradient(135deg, var(--primary), var(--primary-dark)); border-radius: var(--border-radius-md); padding: 2rem; color: white; display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; box-shadow: var(--shadow-md);">
+                <div>
+                    <h2 style="color: white; font-family: 'Outfit', sans-serif; margin-bottom: 0.5rem;">Calculate Your
+                        Next Trip Cost</h2>
+                    <p style="opacity: 0.9;">Plan your travel, stay, and food budget accurately.</p>
+                </div>
+                <a href="planner.html" class="btn" style="background: white; color: var(--primary);">Start Planner</a>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+
+                <!-- Saved / My Plans -->
+                <div class="dash-card" style="grid-column: span 2;">
+                    <div class="dash-card-header">
+                        <h3><i class="fa-solid fa-bookmark" style="color: var(--primary); margin-right: 0.5rem;"></i>
+                            Saved Trip Plans</h3>
+                        <a href="#" style="font-size: 0.85rem; color: var(--primary);">View All</a>
+                    </div>
+                    <div class="saved-list">
+                        <div class="saved-item">
+                            <img src="assets/tirupati.jpg" class="saved-img" alt="Tirupati" loading="lazy">
+                            <div class="saved-info" style="flex: 1;">
+                                <h4>Tirupati Weekend Trip</h4>
+                                <p><i class="fa-regular fa-calendar"></i> Oct 12 - Oct 14 • 2 Nights</p>
+                            </div>
+                            <div style="text-align: right;">
+                                <div class="status-pill" style="margin-bottom: 0.5rem;">Planned</div>
+                                <div style="font-weight: 600; color: var(--text-dark);">Est: ₹4,500</div>
+                            </div>
+                        </div>
+                        <hr style="border: none; border-top: 1px dashed #E5E7EB;">
+                        <div class="saved-item">
+                            <img src="assets/srisailam.jpg" class="saved-img" alt="Srisailam" loading="lazy">
+                            <div class="saved-info" style="flex: 1;">
+                                <h4>Srisailam Family Darshan</h4>
+                                <p><i class="fa-regular fa-calendar"></i> Nov 05 - Nov 07 • 2 Nights</p>
+                            </div>
+                            <div style="text-align: right;">
+                                <div class="status-pill"
+                                    style="background: #FEF3C7; color: #D97706; margin-bottom: 0.5rem;">Draft</div>
+                                <div style="font-weight: 600; color: var(--text-dark);">Est: ₹8,000</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Searches / Favorites -->
+                <div class="dash-card">
+                    <div class="dash-card-header">
+                        <h3><i class="fa-solid fa-clock-rotate-left"
+                                style="color: var(--primary); margin-right: 0.5rem;"></i> Recent Searches</h3>
+                    </div>
+                    <div class="saved-list">
+                        <a href="temple-detail.html?id=kashi" class="saved-item"
+                            style="padding: 0.5rem; border-radius: 8px; transition: background 0.2s;">
+                            <div class="saved-info">
+                                <h4>Kashi Vishwanath</h4>
+                                <p>Varanasi, UP</p>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"
+                                style="margin-left: auto; color: var(--text-muted); font-size: 0.8rem;"></i>
+                        </a>
+                        <a href="temple-detail.html?id=ramanathaswamy" class="saved-item"
+                            style="padding: 0.5rem; border-radius: 8px; transition: background 0.2s;">
+                            <div class="saved-info">
+                                <h4>Ramanathaswamy</h4>
+                                <p>Rameshwaram, TN</p>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"
+                                style="margin-left: auto; color: var(--text-muted); font-size: 0.8rem;"></i>
+                        </a>
+                        <a href="temple-detail.html?id=vaishno" class="saved-item"
+                            style="padding: 0.5rem; border-radius: 8px; transition: background 0.2s;">
+                            <div class="saved-info">
+                                <h4>Vaishno Devi</h4>
+                                <p>Katra, J&K</p>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"
+                                style="margin-left: auto; color: var(--text-muted); font-size: 0.8rem;"></i>
+                        </a>
+                    </div>
+                    <a href="temples.html" class="btn btn-secondary"
+                        style="width: 100%; margin-top: 1.5rem; padding: 0.5rem;">Explore More</a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
